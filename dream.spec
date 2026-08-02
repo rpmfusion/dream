@@ -7,7 +7,7 @@
 
 Name:		dream
 Version:	2.3.0~%{svn_suffix}
-Release:	8%{?dist}
+Release:	9%{?dist}
 Summary:	A software radio for AM and Digital Radio Mondiale (DRM)
 License:	GPLv2+
 URL:		https://sourceforge.net/projects/drm/
@@ -82,6 +82,9 @@ desktop-file-install --add-category="Utility" \
 %{_metainfodir}/net.sourceforge.Dream.metainfo.xml
 
 %changelog
+* Sun Aug 02 2026 RPM Fusion Release Engineering <leigh123linux@rpmfusion.org> - 2.3.0~20230725svnr1406-9
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_45_Mass_Rebuild
+
 * Wed Apr 15 2026 Nicolas Chauvet <kwizart@gmail.com> - 2.3.0~20230725svnr1406-8
 - Rebuilt for pcre
 
